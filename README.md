@@ -1,6 +1,6 @@
 # AirArcade
 
-Play sports with your body. Stand in front of your Mac's camera and swing, punch, duck, dive and pose, against the computer or a friend.
+Fifteen games you play with your body. Stand in front of your Mac's camera and swing, punch, throw, slice, aim and dive, against the computer or a friend.
 
 **[Download AirArcade](https://github.com/nitya-afk/AirArcade-download/releases/latest/download/AirArcade.zip)** (you need a Mac with Apple silicon, macOS 14 or later, and a camera)
 
@@ -8,9 +8,10 @@ New here? Follow the [first-time steps](#first-time-here-start-with-these-steps)
 
 | | | |
 | --- | --- | --- |
-| ![Boxing](boxing.jpg) | ![Padel](padel.jpg) | ![Table tennis](tableTennis.jpg) |
+| ![Boxing](boxing.jpg) | ![Air hockey](airHockey.jpg) | ![Basketball](hoops.jpg) |
+| ![Archery](archery.jpg) | ![Slice](slice.jpg) | ![Table tennis](tableTennis.jpg) |
 
-Table tennis, tennis, padel, badminton, boxing, goalkeeper, dodgeball, quick draw, red light green light, rock paper scissors and pose match.
+Table tennis, tennis, padel, badminton, boxing, air hockey, basketball, archery, slice, goalkeeper, dodgeball, quick draw, red light green light, rock paper scissors and pose match.
 
 ## First time here? Start with these steps
 
